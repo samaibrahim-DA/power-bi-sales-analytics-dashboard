@@ -10,7 +10,7 @@ The project focuses on understanding business performance, identifying trends, e
 
 *A walkthrough showcasing the interactive dashboard, page navigation, dynamic filtering, and sales performance analysis.*
 
-<!-- Add your LinkedIn or YouTube video link here -->
+[![Watch Dashboard Demo](https://img.shields.io/badge/▶_Watch_Dashboard_Demo-Click_Here-red?style=for-the-badge&logo=youtube)](https://youtube.com/shorts/AyPfdyrckoU?feature=share)
 
 ---
 
